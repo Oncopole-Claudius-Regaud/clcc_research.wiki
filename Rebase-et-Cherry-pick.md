@@ -60,28 +60,3 @@ git cherry-pick --abort
 ```
 
 ---
-
-## Rebase --onto (déplacer un commit précis)
-
-```bash
-git rebase --onto <nouvelle-base> <ancien-parent> <branche>
-```
-
-**Exemple :**
-```bash
-# Trouver le parent du commit à déplacer
-git log --oneline feature/ma-feature
-
-# Rebaser après le dernier commit de develop
-git rebase --onto effac9c abc1234 feature/ma-feature
-```
-
----
-
-## Force push après rebase
-
-```bash
-git push origin <ma-branche> --force
-```
-
-> ⚠️ À utiliser uniquement si vous êtes **seul sur la branche**.
