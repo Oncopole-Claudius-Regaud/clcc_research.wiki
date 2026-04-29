@@ -127,12 +127,6 @@ git push origin main
 
 ---
 
-## Notes et observations
-
-_Ajouter ici les observations, résultats intermédiaires,
-décisions techniques ou liens vers des documents externes._
-</code></pre>
-<hr>
 <h2>Pages de features existantes</h2>
 
 ID | Branche | Tag stable | Statut
