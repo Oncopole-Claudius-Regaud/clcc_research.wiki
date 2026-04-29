@@ -71,7 +71,6 @@ git fetch --all
 
 | Champ | Valeur |
 |---|---|
-| **ID Traçabilité** | FEAT-XXX |
 | **Nom de la branche** | feature/&lt;nom&gt; |
 | **Tag de version stable** | vX.X-&lt;nom&gt; |
 | **Auteur** | @github-username |
@@ -109,7 +108,7 @@ le contexte scientifique ou technique, et ce qu'elle apporte au projet.
 \```bash
 git checkout --orphan feature/&lt;nom&gt;
 git rm -rf .
-git commit -m "init: feature/&lt;nom&gt; [FEAT-XXX]"
+git commit -m "init: feature/&lt;nom&gt;"
 git push -u origin feature/&lt;nom&gt;
 \```
 
