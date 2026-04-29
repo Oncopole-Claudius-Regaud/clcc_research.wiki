@@ -50,25 +50,5 @@ Admin | 👑 Accès total | Administrateur technique
 <li>Secrets et webhooks</li>
 <li>Suppression du repo</li>
 </ul>
-<hr>
-<h2>Configuration recommandée</h2>
-<pre><code>Chercheur contributeur   → Write
-Responsable scientifique → Maintain
-Admin technique          → Admin
-Partenaire externe INRIA → Read ou Write selon besoin
-</code></pre>
-<hr>
-<h2>Activer les notifications de Pull Request</h2>
-<p>Pour recevoir un email à chaque PR ouverte vers <code>main</code> :</p>
-<pre><code>github.com → Settings → Notifications
-→ Pull requests ✅
-→ Email activé ✅
-</code></pre>
-<p>Et dans le repo :</p>
-<pre><code>Repo → Watch → All Activity
-</code></pre>
-<blockquote>
-<p>Le fichier <code>.github/CODEOWNERS</code> permet d'être automatiquement ajouté comme <strong>reviewer requis</strong> sur toutes les PR.</p>
-</blockquote></body></html><!--EndFragment-->
 </body>
 </html>
