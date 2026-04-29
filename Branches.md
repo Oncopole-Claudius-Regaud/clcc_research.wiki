@@ -31,9 +31,6 @@ git commit -m "init: feature/Dev-&lt;nom&gt;"
 # 5. Pousser sur le remote
 git push -u origin feature/&lt;nom-de-la-feature&gt;
 </code></pre>
-<blockquote>
-<p>🔖 <code>[FEAT-XXX]</code> est le <strong>numéro de traçabilité</strong> qui doit correspondre au tag et à la page Wiki (ex: <code>FEAT-001</code>).</p>
-</blockquote>
 <hr>
 <h2>Convention de nommage des branches</h2>
 <pre><code>feature/LLM-&lt;description&gt;   → pour les prompts LLM
