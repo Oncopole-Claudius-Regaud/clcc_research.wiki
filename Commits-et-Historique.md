@@ -6,25 +6,7 @@
 <p>Chaque message de commit doit suivre ce format :</p>
 <pre><code>&lt;type&gt;: &lt;description courte&gt; [FEAT-XXX]
 </code></pre>
-<h3>Types de commit</h3>
 
-Type | Usage
--- | --
-init | Premier commit d'une branche
-feat | Nouvelle fonctionnalité
-fix | Correction de bug
-refactor | Amélioration du code sans nouvelle fonctionnalité
-docs | Documentation uniquement
-test | Ajout ou modification de tests
-chore | Maintenance, config, dépendances
-
-
-<h3>Exemples</h3>
-<pre><code class="language-bash">git commit -m "init: feature/llm-radio-torax [FEAT-001]"
-git commit -m "feat: ajout prompt classification nodules [FEAT-001]"
-git commit -m "fix: correction parsing compte-rendu [FEAT-001]"
-git commit -m "docs: mise à jour wiki FEAT-001"
-</code></pre>
 <blockquote>
 <p>🔖 Le <code>[FEAT-XXX]</code> en fin de message permet de <strong>tracer chaque commit</strong> vers sa page Wiki et son tag de version.</p>
 </blockquote>
