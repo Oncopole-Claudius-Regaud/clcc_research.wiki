@@ -24,9 +24,9 @@ git rm -rf .
 
 # 4. Ajouter vos fichiers et faire le premier commit
 git add .
-git commit -m "init: feature/LLM-&lt;nom&gt; [FEAT-XXX]"
+git commit -m "init: feature/LLM-&lt;nom&gt;"
 # ou
-git commit -m "init: feature/Dev-&lt;nom&gt; [FEAT-XXX]"
+git commit -m "init: feature/Dev-&lt;nom&gt;"
 
 # 5. Pousser sur le remote
 git push -u origin feature/&lt;nom-de-la-feature&gt;
