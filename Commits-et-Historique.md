@@ -2,15 +2,9 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>📝 Commits et Historique</h1>
 <hr>
-<h2>Convention des messages de commit</h2>
-<p>Chaque message de commit doit suivre ce format :</p>
-<pre><code>&lt;type&gt;: &lt;description courte&gt; [FEAT-XXX]
+<h2>Ecriture commit</h2>
+<pre><code class="language-bash">git commit -m 'ton commentaire qui résume le travail que tu pousses sur le repo'
 </code></pre>
-
-<blockquote>
-<p>🔖 Le <code>[FEAT-XXX]</code> en fin de message permet de <strong>tracer chaque commit</strong> vers sa page Wiki et son tag de version.</p>
-</blockquote>
-<hr>
 <h2>Afficher l'historique</h2>
 <h3>Arbre complet de toutes les branches</h3>
 <pre><code class="language-bash">git log --oneline --graph --all --decorate
