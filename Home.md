@@ -37,7 +37,9 @@ Chapitre | Description
         ↓
 6. Taguer la version stable (ex: v1.0-feature-name)
         ↓
-7. Créer une Release GitHub + documenter dans le Wiki
+7. Pull request vers Main
+        ↓
+8. Validation de la demande Pull Request par un Admin du repo
 </code></pre>
 <hr>
 <h2>📋 Pour chaque nouvelle feature</h2>
