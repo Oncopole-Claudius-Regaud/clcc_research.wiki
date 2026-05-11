@@ -7,8 +7,6 @@ v<majeur>.<mineur>-<nom-de-la-feature>
 **Exemples :**
 
 v1.0-llm-oncopole-radio-torax
-v1.1-llm-oncopole-radio-torax   ← après retours cliniques
-v2.0-llm-oncopole-radio-torax   ← refonte majeure
 
 ---
 
