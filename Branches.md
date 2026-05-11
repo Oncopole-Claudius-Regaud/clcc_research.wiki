@@ -8,22 +8,26 @@ Cette page décrit le processus complet de création et gestion des branches dan
 
 - `main` est la branche **stable et protégée** — aucun push direct autorisé
 - Chaque feature ou expérimentation vit dans sa **propre branche isolée**
+- Une branche de feature ne partage **ni historique ni fichiers** avec `main`
 - Chaque branche de feature doit avoir sa **page de documentation** dans ce Wiki
 
 ---
 
 ## Convention de nommage des branches
 
+````
 feature/LLM-<description>   → pour les prompts LLM
 feature/Dev-<description>   → pour le code / développement
+````
 
 **Exemples :**
 
+````
 feature/LLM-oncopole-radio-torax
 feature/LLM-prompt-classification-inria
 feature/Dev-export-resultats-clcc
 feature/Dev-pipeline-preprocessing
-
+````
 
 > 📖 Voir [[Convention de Nommage]] pour les règles complètes.
 
@@ -34,10 +38,13 @@ feature/Dev-pipeline-preprocessing
 ````bash
 # Branches locales uniquement
 git branch
+
 # Branches distantes uniquement
 git branch -r
+
 # Toutes les branches (local + remote)
 git branch -a
+
 # Mettre à jour depuis le remote
 git fetch --all
 ````
@@ -91,8 +98,10 @@ le contexte scientifique ou technique, et ce qu'elle apporte au projet.
 ## Commandes clés
 
 ### Taguer une version stable
+
 ```bash
 git tag vX.X-<nom>
+
 git push origin --tags
 ```
 
@@ -104,7 +113,3 @@ git push origin --tags
 |---|---|---|---|
 | [[FEAT-001 — LLM Oncopole Radio Torax]] | feature/LLM-oncopole-radio-torax | v1.0-LLM-oncopole-radio-torax | ✅ Stable |
 ````
-
-
-
-
