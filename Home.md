@@ -25,21 +25,18 @@ Chapitre | Description
 
 <hr>
 <h2>🔄 Cycle de vie d'une contribution</h2>
-<pre><code>1. Créer une branche feature/ isolée de main
+<pre><code>1. Créer une branche feature/ depuis main
         ↓
 2. Développer et committer avec des messages clairs
         ↓
-3. Créer une Pull Request vers main
+3. Taguer la version stable (ex: v1.0-feature-name)
         ↓
-4. Review et approbation par le maintainer
+4. Créer une Pull Request vers main
         ↓
-5. Cherry-pick du commit stable sur main
+5. Review de la validation documentaire de la future
         ↓
-6. Taguer la version stable (ex: v1.0-feature-name)
+6. Merge vers Main
         ↓
-7. Pull request vers Main
-        ↓
-8. Validation de la demande Pull Request par un Admin du repo
 </code></pre>
 <hr>
 <h2>📋 Pour chaque nouvelle feature</h2>
