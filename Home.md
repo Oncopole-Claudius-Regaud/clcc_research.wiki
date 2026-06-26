@@ -17,7 +17,6 @@ Chapitre | Description
 -- | --
 [[Branches]] | Créer et gérer vos branches
 [[Commits et Historique]] | Bonnes pratiques de commit
-[[Rebase et Cherry-pick]] | Réécrire et déplacer des commits
 [[Tags et Releases]] | Versionner et livrer
 [[Convention de Nommage]] | Nommer branches, tags et commits
 [[Rôles GitHub]] | Droits et responsabilités
@@ -36,7 +35,7 @@ Chapitre | Description
 5. Review de la validation documentaire de la future
         ↓
 6. Merge vers Main
-        ↓
+        
 </code></pre>
 <hr>
 <h2>📋 Pour chaque nouvelle feature</h2>
