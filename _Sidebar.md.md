@@ -7,4 +7,5 @@
 - [[Convention de Nommage]]
 - [[Rôles GitHub]]
 - [[LLM - FEATURE]]
+    -[[Variables radio]]
 - [[SCRIPT ‐ FEATURE]]
