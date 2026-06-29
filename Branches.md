@@ -106,10 +106,3 @@ git push origin --tags
 ```
 
 ---
-
-## Pages de features existantes
-
-| ID | Branche | Tag stable | Statut |
-|---|---|---|---|
-| [[FEAT-001 — LLM Oncopole Radio Torax]] | feature/LLM-oncopole-radio-torax | v1.0-LLM-oncopole-radio-torax | ✅ Stable |
-````
