@@ -6,5 +6,5 @@
 - [[Tags et Releases]]
 - [[Convention de Nommage]]
 - [[Rôles GitHub]]
-- [[LLM - Feature]]
+- [[LLM - FEATURE]]
 - [[SCRIPT ‐ FEATURE]]
