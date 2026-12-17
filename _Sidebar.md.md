@@ -9,3 +9,4 @@
 - [[LLM - FEATURE]]
    - [[Variables radio]]
 - [[SCRIPT ‐ FEATURE]]
+   - [[Script Api Insee]]
