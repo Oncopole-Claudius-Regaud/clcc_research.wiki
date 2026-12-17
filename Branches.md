@@ -109,4 +109,4 @@ git push origin --tags
 
 ## Commentaires des autres centres
 
-Remarques des autres centres sur la fonctionnalité
+Remarques des autres centres sur la fonctionnalité pour des améliorations
