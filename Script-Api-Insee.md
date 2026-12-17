@@ -32,9 +32,11 @@ Permet de se connecter à l'API du gouv pour extraire la dernière liste des per
 
 | Tag | Date | Description |
 |---|---|---|
-| `vX.X-<nom>` | JJ/MM/AAAA | Description de la version stable |
+| `v1.0-<Extraction qualifié de l'insee>` | 17/12/2026 | Description de la version stable |
 
 ---
+
+Extraction de la base insee
 
 ## Commandes clés
 
