@@ -24,6 +24,9 @@ Chapitre | Description
 
 <hr>
 <h2>🔄 Cycle de vie d'une contribution</h2>
+
+> [!WARNING]
+>  1 . Faire la commande `git pull` dès qu'on est sur la branche `main` pour éviter les conflits.
 <pre><code>1. Créer une branche feature/ depuis main
         ↓
 2. Développer et committer avec des messages clairs
