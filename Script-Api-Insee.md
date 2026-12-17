@@ -4,7 +4,7 @@
 
 | Champ | Valeur |
 |---|---|
-| **Nom de la branche** | feature/<nom> |
+| **Nom de la branche** | feature/Dev-extract_api_insee|
 | **Tag de version stable** | vX.X-<nom> |
 | **Auteur** | @github-florian |
 | **Date de création** | 17/12/2026 |
