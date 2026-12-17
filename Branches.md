@@ -107,4 +107,6 @@ git push origin --tags
 
 ---
 
-## Commaentaires des autres centres
+## Commentaires des autres centres
+
+Remarques des autres centres sur la fonctionnalité
