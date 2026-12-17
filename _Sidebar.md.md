@@ -7,7 +7,7 @@
 - [[Convention de Nommage]]
 - [[Rôles GitHub]]
 - [[LLM - FEATURE]]
-  -[[Centre- Nice]]
+  - [[Centre- Nice]]
    - [[Variables radio]]
 - [[SCRIPT ‐ FEATURE]]
    - [[Script Api Insee]]
