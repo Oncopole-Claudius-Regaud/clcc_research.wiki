@@ -1,0 +1,49 @@
+# 🔬 FEAT-Dev — Extraction api insee
+
+## Informations
+
+| Champ | Valeur |
+|---|---|
+| **Nom de la branche** | feature/<nom> |
+| **Tag de version stable** | vX.X-<nom> |
+| **Auteur** | @github-florian |
+| **Date de création** | 17/12/2026 |
+| **Statut** | 🟡 En cours  |
+
+---
+
+## Objectif
+
+Récupérer un fichier insee afin de croiser les personnes décédé avec le DPI
+
+---
+
+## Fichiers principaux
+
+| Fichier | Description |
+|---|---|
+| `Connecteur_Api.py` |
+
+Permet de se connecter à l'API du gouv pour extraire la dernière liste des personnes décédés.
+
+---
+
+## Historique des versions
+
+| Tag | Date | Description |
+|---|---|---|
+| `vX.X-<nom>` | JJ/MM/AAAA | Description de la version stable |
+
+---
+
+## Commandes clés
+
+### Taguer une version stable
+
+```bash
+git tag vX.X-<nom>
+
+git push origin --tags
+```
+
+---
