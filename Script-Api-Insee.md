@@ -5,7 +5,7 @@
 | Champ | Valeur |
 |---|---|
 | **Nom de la branche** | feature/Dev-extract_api_insee|
-| **Tag de version stable** | vX.X-<nom> |
+| **Tag de version stable** | v1.0-<Extraction qualifié de l'insee> |
 | **Auteur** | @github-florian |
 | **Date de création** | 17/12/2026 |
 | **Statut** | 🟡 En cours  |
